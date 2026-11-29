@@ -54,7 +54,7 @@ jobs:
       - name: Assemble Pages artifact
         run: |
           mkdir -p "$RUNNER_TEMP/pages-site/web_client/2027"
-          cp -a index.html CNAME favicon.ico images email_assets "$RUNNER_TEMP/pages-site/"
+          cp -a index.html tool.html CNAME favicon.ico images email_assets "$RUNNER_TEMP/pages-site/"
           cp -a web_client/2027/out/. "$RUNNER_TEMP/pages-site/web_client/2027/"
           touch "$RUNNER_TEMP/pages-site/.nojekyll"
 
